@@ -1,0 +1,27 @@
+{
+  "en": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "register": "Register"
+  },
+  "te": {
+    "welcome": "స్వాగతం",
+    "login": "ప్రవేశించు",
+    "register": "నమోదు చేసుకోండి"
+  },
+  "kn": {
+    "welcome": "ಸ್ವಾಗತ",
+    "login": "ಲಾಗಿನ್",
+    "register": "ನೋಂದಣಿ"
+  },
+  "hi": {
+    "welcome": "स्वागत है",
+    "login": "लॉगिन",
+    "register": "रजिस्टर करें"
+  },
+  "ta": {
+    "welcome": "வரவேற்கிறோம்",
+    "login": "உள்நுழைய",
+    "register": "பதிவு செய்யவும்"
+  }
+}
